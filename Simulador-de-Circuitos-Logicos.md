@@ -1,0 +1,1 @@
+En este proyecto se implementrá una simulacion de circuitos logicos creada por el usuario, y que este puede obtener una salida luego de realizar las operaciones respectivas.
