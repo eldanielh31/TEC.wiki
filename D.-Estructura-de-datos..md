@@ -1,0 +1,2 @@
+# Lista Enlazada.
+Lista Simplemente enlazada de objetos tipo Componente, donde se encuentra una cabeza y el nodo apunta al siguiente. Se utiliza distintas referencias en la lista, que hacen referencia a los input y output de cada componente.
